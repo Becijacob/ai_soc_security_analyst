@@ -1,0 +1,177 @@
+SOC Incident Response Playbook
+
+
+
+1. Brute Force Attacks
+
+   - Multiple failed login attempts
+
+   - Repeated authentication failures
+
+   - Suspicious IP activity
+
+   - Account lock events
+
+
+
+Recommended Actions:
+
+- Block suspicious IPs
+
+- Enable MFA
+
+- Reset compromised credentials
+
+- Review authentication logs
+
+
+
+-----------------------------------
+
+
+
+2. Privilege Escalation Attacks
+
+   - Unauthorized admin access attempts
+
+   - Abnormal permission changes
+
+   - Suspicious PowerShell execution
+
+
+
+Recommended Actions:
+
+- Audit privileged accounts
+
+- Disable suspicious sessions
+
+- Review RBAC permissions
+
+
+
+-----------------------------------
+
+
+
+3. Malware Detection
+
+   - Suspicious executable activity
+
+   - Antivirus signature alerts
+
+   - Endpoint compromise indicators
+
+
+
+Recommended Actions:
+
+- Isolate infected endpoints
+
+- Run malware scan
+
+- Block malicious hashes
+
+
+
+-----------------------------------
+
+
+
+4. Suspicious Network Activity
+
+   - Unusual outbound traffic
+
+   - Connections to unknown domains
+
+   - Data exfiltration indicators
+
+
+
+Recommended Actions:
+
+- Block malicious domains
+
+- Inspect firewall logs
+
+- Monitor network traffic
+
+
+
+-----------------------------------
+
+
+
+5. MFA Failure Events
+
+   - Multiple MFA failures
+
+   - Suspicious login locations
+
+   - Credential stuffing indicators
+
+
+
+Recommended Actions:
+
+- Force password reset
+
+- Enable conditional access
+
+- Investigate user activity
+
+
+
+-----------------------------------
+
+
+
+6. MITRE ATT&CK Mapping
+
+
+
+Brute Force:
+
+- T1110
+
+
+
+Privilege Escalation:
+
+- T1068
+
+
+
+PowerShell Abuse:
+
+- T1059
+
+
+
+Credential Access:
+
+- T1003
+
+
+
+Exfiltration:
+
+- T1041
+
+
+
+-----------------------------------
+
+
+
+7. Severity Levels
+
+
+
+CRITICAL -> Confirmed compromise
+
+HIGH -> Active attack attempt
+
+MEDIUM -> Suspicious activity
+
+LOW -> Informational event

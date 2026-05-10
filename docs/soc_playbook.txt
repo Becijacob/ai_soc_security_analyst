@@ -1,0 +1,27 @@
+SOC Security Investigation Playbook
+
+1. Multiple failed login attempts may indicate:
+   - brute force attack
+   - credential stuffing
+   - unauthorized access attempts
+
+2. Account lock events indicate:
+   - suspicious authentication behavior
+   - repeated failed login attempts
+
+3. Unauthorized access attempts should be:
+   - investigated immediately
+   - correlated with IP reputation
+   - mapped to MITRE ATT&CK techniques
+
+4. Recommended actions:
+   - block suspicious IPs
+   - enforce MFA
+   - review authentication logs
+   - reset compromised credentials
+
+5. Severity Levels:
+   CRITICAL -> confirmed compromise
+   HIGH -> active attack attempt
+   MEDIUM -> suspicious activity
+   LOW -> informational event

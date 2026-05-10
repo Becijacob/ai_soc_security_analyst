@@ -1,0 +1,6 @@
+2026-05-10 20:16:39.473245 WARNING Multiple failed logins from 192.168.1.10
+2026-05-10 20:16:39.473245 INFO User login success from 10.0.0.5
+2026-05-10 20:16:39.473245 ERROR Unauthorized access attempt
+2026-05-10 20:16:39.473245 WARNING Suspicious PowerShell execution detected
+2026-05-10 20:16:39.473245 WARNING Multiple MFA failures detected
+2026-05-10 20:16:39.473245 WARNING Possible brute force attack detected
